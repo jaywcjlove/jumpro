@@ -1,0 +1,63 @@
+name: 🙋‍♂️ [Jumpro] - Support & Feedback
+description: Get help with Jumpro, report bugs, or request features.
+title: '🙋‍♂️ Support & Feedback: Jumpro'
+labels: ['support', 'feedback', 'question']
+assignees:
+  - jaywcjlove
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please provide as much detail as possible about your support request or feedback.
+
+        **Jumpro** is a quick-navigation menu that keeps frequently used files, folders, apps, and website links together. It can be opened from the menu bar or with a custom keyboard shortcut.
+
+        ### Contact Information
+
+        If you encounter any issues or need support while using our app, please feel free to contact us through the following methods:
+
+        - **Email Support**: [kennyiseeyou@gmail.com](mailto:kennyiseeyou@gmail.com)
+        - **Social Media**: [Twitter](https://twitter.com/jaywcjlove)
+
+        We will respond to your message as soon as possible. Thank you for your support of our app!
+
+  - type: textarea
+    attributes:
+      label: 🙋‍♂️ How can we help you?
+      description: Describe the issue you're facing or the feature you'd like to request. Include the shortcut type and steps to reproduce it.
+      placeholder: For example, I'm experiencing an issue with...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os_version
+    attributes:
+      label: "💻 Desktop"
+      description: Your operating system and version.
+      options:
+        - macOS 27.x (Golden Gate)
+        - macOS 26.x (Tahoe)
+        - macOS 15.x (Sequoia)
+        - macOS 14.x (Sonoma)
+      default: 0
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: |
+        **How can I send you a crash report for one of your apps?**
+
+        - macOS Open Finder
+        - Select Go to **Folder…** from the Go menu <kbd>⇧</kbd> + <kbd>⌘</kbd> + <kbd>G</kbd>
+        - Enter: **~/Library/Logs/DiagnosticReports**
+        - In the resulting list, select all files that starts with the app name, ZIP them, and send me
+        - Attach the file to this issue
+
+  - type: textarea
+    attributes:
+      label: ℹ️ Additional context
+      description: Add any additional information that could be helpful.
+      placeholder: e.g. shortcut type, target path or URL (remove sensitive information), screenshots, steps to reproduce
+    validations:
+      required: false

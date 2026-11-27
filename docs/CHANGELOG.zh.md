@@ -1,0 +1,17 @@
+<p align="right">
+  <a href="./CHANGELOG.md">English</a>
+</p>
+<!--rehype:style=float: right; bottom: -36px; position: relative;-->
+
+更新日志
+===
+
+<a target="_blank" href="https://github.com/jaywcjlove/jumpro/releases/latest/" title="Jumpro for macOS">
+  <img alt="从 Mac App Store 下载 Jumpro" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
+</a>
+
+## [v1.0.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.0.0)
+
+- 推出文件、文件夹、应用和网页链接的快捷导航菜单。
+- 支持通过菜单栏图标和自定义快捷键快速访问。
+- 支持快捷项的添加、编辑和整理。
