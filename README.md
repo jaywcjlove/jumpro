@@ -1,6 +1,7 @@
 <div align="center">
   <br />
   <br />
+  <img src="./assets/logo.png" width="160" height="160">
   <h1>Jumpro</h1>
   <p>
     <a href="./README.zh.md">简体中文</a> •
