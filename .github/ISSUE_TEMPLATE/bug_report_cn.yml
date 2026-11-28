@@ -9,6 +9,8 @@ body:
   - type: markdown
     attributes:
       value: |
+        <img align="right" height="100" alt="Jumpro" src="https://github.com/user-attachments/assets/60d55734-2e76-4478-ad4c-0dfd01507bfb" /> 请尽可能详细地提供您的支持请求或反馈。
+
         **Jumpro** 是一个快捷导航菜单，可将常用的文件、文件夹、应用和网页链接集中管理。你可以通过菜单栏图标或自定义快捷键快速呼出菜单。
 
         ### 联系信息

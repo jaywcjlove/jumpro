@@ -8,7 +8,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please provide as much detail as possible about your support request or feedback.
+        <img align="right" height="86" alt="Jumpro Logo" src="https://github.com/user-attachments/assets/60d55734-2e76-4478-ad4c-0dfd01507bfb"> Please provide as much detail as possible about your support request or feedback.
 
         **Jumpro** is a quick-navigation menu that keeps frequently used files, folders, apps, and website links together. It can be opened from the menu bar or with a custom keyboard shortcut.
 
