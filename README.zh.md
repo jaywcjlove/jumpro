@@ -27,21 +27,6 @@
 - 支持通过 Finder 选择、拖放或快捷项编辑器添加内容
 - 在 Mac 的任意位置快速打开常用资源
 
-## 使用方式
-
-1. 从“应用程序”文件夹打开 Jumpro。
-2. 点击菜单栏图标，或为快捷菜单设置自定义快捷键。
-3. 添加应用、文件、文件夹或网页链接。
-4. 整理快捷项，让常用内容位于顺手的位置。
-5. 需要时呼出菜单，选择对应项目即可打开。
-
-## 相关链接
-
-- [源代码](https://github.com/jaywcjlove/jumpro.git)
-- [反馈与支持](https://github.com/jaywcjlove/jumpro/issues/new/choose)
-- [隐私政策](./docs/privacy-policy.zh.md)
-- [服务条款](./docs/terms-of-service.zh.md)
-
 <!--idoc:config:
 title: Jumpro
 keywords: 快捷导航,快捷方式,文件,文件夹,应用,网页,链接,菜单栏,快捷键,效率,Jumpro

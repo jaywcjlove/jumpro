@@ -27,19 +27,4 @@ Open the menu from the menu bar icon or with a custom keyboard shortcut. Select 
 - Add items with Finder selection, drag and drop, or the item editor
 - Open shortcuts quickly from anywhere on your Mac
 
-## How to use
-
-1. Open Jumpro from Applications.
-2. Click the menu bar icon or set a keyboard shortcut for the menu.
-3. Add an app, file, folder, or website link.
-4. Organize your shortcuts so the most useful items are easy to reach.
-5. Open the menu and select an item whenever you need it.
-
-## Links
-
-- [Source code](https://github.com/jaywcjlove/jumpro.git)
-- [Feedback and support](https://github.com/jaywcjlove/jumpro/issues/new/choose)
-- [Privacy policy](./docs/privacy-policy.md)
-- [Terms of service](./docs/terms-of-service.md)
-
 <!--version: v1.0.0-->
