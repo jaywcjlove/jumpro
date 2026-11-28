@@ -32,4 +32,4 @@ Open the menu from the menu bar icon or with a custom keyboard shortcut. Select 
 - Add items with Finder selection, drag and drop, or the item editor
 - Open shortcuts quickly from anywhere on your Mac
 
-<!--version: v1.0.0-->
+<!--version: v0.0.1-->
