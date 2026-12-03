@@ -13,5 +13,5 @@ Changelog
 ## [v1.0.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.0.0)
 
 - Introduced a quick-navigation menu for files, folders, apps, and website links.
-- Added menu bar and custom keyboard shortcut access.
+- Added menu bar and custom keyboard shortcut access. 
 - Added shortcut creation, editing, and organization.
