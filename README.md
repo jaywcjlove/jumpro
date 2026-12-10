@@ -22,6 +22,8 @@
 
 ![Jumpro 3](./assets/screenshots-3.jpg)
 
+![Jumpro 4](./assets/screenshots-4.jpg)
+
 Jumpro is a quick-navigation menu for macOS that keeps your frequently used files, folders, apps, and website links together, ready whenever you need them.
 
 Open the menu from the menu bar icon or with a custom keyboard shortcut. Select an item to open it immediately—no Finder browsing, Dock hunting, or address typing required.

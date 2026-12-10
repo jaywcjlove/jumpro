@@ -10,6 +10,14 @@
   <img alt="从 Mac App Store 下载 Jumpro" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.2.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.2.0)
+
+1. feat: 添加“打开方式”菜单和菜单栏设置
+2. feat: 将设置拆分为“通用”和“快捷键”两个部分
+3. feat: 文件和文件夹路径支持显示相对于用户主目录的路径
+4. feat: 支持直接从列表中刷新文件和文件夹快捷方式
+5. fix: 修复打开指针菜单时的优先级反转问题
+
 ## [v1.0.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.0.0)
 
 - 推出文件、文件夹、应用和网页链接的快捷导航菜单。
