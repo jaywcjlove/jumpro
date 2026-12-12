@@ -10,6 +10,15 @@
   <img alt="从 Mac App Store 下载 Jumpro" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.3.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.3.0)
+
+1. fix: open the main window from Show Window
+2. fix: show the Open With submenu for files
+3. fix: focus the pointer menu search field on click
+4. fix: localize the More menu accessibility label
+5. fix: recognize Settings windows in every language
+6. chore: update localized shortcut and folder copy
+
 ## [v1.2.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.2.0)
 
 1. feat: 添加“打开方式”菜单和菜单栏设置

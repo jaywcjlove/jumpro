@@ -10,6 +10,15 @@ Changelog
   <img alt="Download Jumpro from the Mac App Store" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.3.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.3.0)
+
+1. fix: 修复通过「显示窗口」打开主窗口的问题
+2. fix: 修复文件的「打开方式」子菜单显示问题
+3. fix: 修复点击指针菜单搜索框时无法自动获取焦点的问题
+4. fix: 本地化「更多」菜单的辅助功能标签
+5. fix: 支持识别所有语言下的设置窗口
+6. chore: 更新本地化快捷键和文件夹相关文案
+
 ## [v1.2.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.2.0)
 
 1. feat: add Open With menus and menu-bar settings 
