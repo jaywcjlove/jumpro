@@ -10,6 +10,14 @@ Changelog
   <img alt="Download Jumpro from the Mac App Store" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.4.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.4.0)
+
+1. feat: show settings as a tab in the main window 
+2. feat: let folder menus hide the Open item 
+3. feat: reopen the pointer menu at the cursor and honor search selections 
+4. chore: add Russian and Vietnamese localizations 
+5. fix: keep the pointer menu search caret on the field that receives typing 
+
 ## [v1.3.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.3.0)
 
 1. fix: 修复通过「显示窗口」打开主窗口的问题

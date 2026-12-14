@@ -10,6 +10,14 @@
   <img alt="从 Mac App Store 下载 Jumpro" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.4.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.4.0)
+
+1. feat: 将设置页面作为一个标签页显示在主窗口中。
+2. feat: 允许文件夹菜单隐藏「打开」选项。
+3. feat: 在光标当前位置重新打开指针菜单，并正确处理搜索结果的选择。
+4. chore: 新增俄语和越南语本地化支持。
+5. fix: 确保指针菜单搜索时，输入光标始终停留在实际接收输入的搜索框中。
+
 ## [v1.3.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.3.0)
 
 1. fix: open the main window from Show Window
