@@ -10,6 +10,14 @@
   <img alt="从 Mac App Store 下载 Jumpro" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.5.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.5.0)
+
+1. feat：仅当菜单项达到指定数量时，才显示菜单搜索框。
+2. feat：新增「关于」页面及通用应用菜单。
+3. feat：支持从「快捷指令」App 的列表中选择快捷指令。
+4. feat：支持直接从菜单运行「快捷指令」。
+5. fix：修复无法打开指向沙盒文件夹之外位置的快捷指令的问题。
+
 ## [v1.4.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.4.0)
 
 1. feat: 将设置页面作为一个标签页显示在主窗口中。
@@ -20,12 +28,12 @@
 
 ## [v1.3.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.3.0)
 
-1. fix: open the main window from Show Window
-2. fix: show the Open With submenu for files
-3. fix: focus the pointer menu search field on click
-4. fix: localize the More menu accessibility label
-5. fix: recognize Settings windows in every language
-6. chore: update localized shortcut and folder copy
+1. fix: 修复通过「显示窗口」打开主窗口的问题
+2. fix: 修复文件的「打开方式」子菜单显示问题
+3. fix: 修复点击指针菜单搜索框时无法自动获取焦点的问题
+4. fix: 本地化「更多」菜单的辅助功能标签
+5. fix: 支持识别所有语言下的设置窗口
+6. chore: 更新本地化快捷键和文件夹相关文案
 
 ## [v1.2.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.2.0)
 

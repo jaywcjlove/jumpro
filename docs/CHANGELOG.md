@@ -10,6 +10,14 @@ Changelog
   <img alt="Download Jumpro from the Mac App Store" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.5.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.5.0)
+
+1. feat: show the menu search field only after a chosen item count
+2. feat: add an About page and the shared app menus
+3. feat: choose a Shortcuts app shortcut from its list
+4. feat: run a Shortcuts app shortcut from the menu
+5. fix: open shortcuts that point outside a sandboxed folder
+
 ## [v1.4.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.4.0)
 
 1. feat: show settings as a tab in the main window 
@@ -20,12 +28,12 @@ Changelog
 
 ## [v1.3.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.3.0)
 
-1. fix: 修复通过「显示窗口」打开主窗口的问题
-2. fix: 修复文件的「打开方式」子菜单显示问题
-3. fix: 修复点击指针菜单搜索框时无法自动获取焦点的问题
-4. fix: 本地化「更多」菜单的辅助功能标签
-5. fix: 支持识别所有语言下的设置窗口
-6. chore: 更新本地化快捷键和文件夹相关文案
+1. fix: open the main window from Show Window
+2. fix: show the Open With submenu for files
+3. fix: focus the pointer menu search field on click
+4. fix: localize the More menu accessibility label
+5. fix: recognize Settings windows in every language
+6. chore: update localized shortcut and folder copy
 
 ## [v1.2.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.2.0)
 
