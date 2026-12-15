@@ -10,6 +10,16 @@
   <img alt="从 Mac App Store 下载 Jumpro" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.6.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.6.0)
+
+1. feat: 调整“打开方式”应用的排序，并在文件夹中列出这些应用。
+2. feat: 当“打开方式”列表为空时，自动添加已安装的编辑器和终端应用。
+3. feat: 支持选择应用来打开文件夹。
+4. feat: 支持使用分隔线对快捷方式进行分组。
+5. feat: 添加快捷方式时，支持先选择快捷方式类型。
+6. feat: 将设置和关于页面改为窄版图标标签。
+7. fix: 修复页面切换时的卡顿问题。
+
 ## [v1.5.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.5.0)
 
 1. feat：仅当菜单项达到指定数量时，才显示菜单搜索框。

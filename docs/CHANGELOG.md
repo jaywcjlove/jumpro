@@ -10,6 +10,16 @@ Changelog
   <img alt="Download Jumpro from the Mac App Store" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.6.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.6.0)
+
+1. feat: reorder Open Folder In apps and list them in the folder 
+2. feat: add installed editors and terminals when Open Folder In is empty 
+3. feat: open a folder in an app you choose 
+4. feat: group shortcuts with a divider 
+5. feat: add a shortcut by choosing its type first 
+6. feat: show Settings and About as narrow icon tabs 
+7. fix: keep page switches from stuttering 
+
 ## [v1.5.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.5.0)
 
 1. feat: show the menu search field only after a chosen item count
