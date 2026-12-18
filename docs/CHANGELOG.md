@@ -10,6 +10,17 @@ Changelog
   <img alt="Download Jumpro from the Mac App Store" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.7.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.7.0)
+
+1. feat: add collapsible shortcut groups that become submenus 
+2. feat: duplicate a shortcut instead of creating it again 
+3. feat: open chosen apps and shortcuts when Jumpro starts 
+4. feat: show recent shortcuts in the Dock with their list icons 
+5. fix: show the opened folder item in Dock history 
+6. fix: keep a shortcut's type unchanged while editing 
+7. fix: remove Show Window and Quit from the main window row menu
+8. fix: open every app in the menu bar My Other Apps menu 
+
 ## [v1.6.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.6.0)
 
 1. feat: reorder Open Folder In apps and list them in the folder 

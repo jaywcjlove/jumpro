@@ -10,6 +10,17 @@
   <img alt="从 Mac App Store 下载 Jumpro" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.7.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.7.0)
+
+1. feat: 添加可折叠的快捷方式分组，并将其显示为子菜单
+2. feat: 支持复制现有快捷方式，无需重新创建
+3. feat: 支持在 Jumpro 启动时自动打开指定的应用和快捷方式
+4. feat: 在 Dock 中显示最近使用的快捷方式及其列表图标
+5. fix: 修复 Dock 历史记录中不显示已打开文件夹的问题
+6. fix: 修复编辑快捷方式时其类型意外改变的问题
+7. fix: 从主窗口行菜单中移除「显示窗口」和「退出」选项
+8. fix: 修复菜单栏「我的其他应用」菜单中无法打开部分应用的问题
+
 ## [v1.6.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.6.0)
 
 1. feat: 调整“打开方式”应用的排序，并在文件夹中列出这些应用。
