@@ -10,6 +10,13 @@
   <img alt="从 Mac App Store 下载 Jumpro" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.8.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.8.0)
+
+1. feat: crop website and app icons to the macOS corner 
+2. feat: crop a custom icon before saving it 
+3. feat: add Spanish and Turkish translations
+4. fix: keep the settings page from hitching on open 
+
 ## [v1.7.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.7.0)
 
 1. feat: 添加可折叠的快捷方式分组，并将其显示为子菜单

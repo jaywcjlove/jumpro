@@ -10,6 +10,13 @@ Changelog
   <img alt="Download Jumpro from the Mac App Store" src="https://jaywcjlove.github.io/sb/download/macos.svg" height="51">
 </a>
 
+## [v1.8.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.8.0)
+
+1. feat: 将网站和应用图标裁剪为 macOS 风格的圆角。
+2. feat: 保存自定义图标前，先进行裁剪。
+3. feat: 新增西班牙语和土耳其语翻译。
+4. fix: 修复设置页面打开时卡顿的问题。
+
 ## [v1.7.0](https://github.com/jaywcjlove/jumpro/releases/tag/v1.7.0)
 
 1. feat: add collapsible shortcut groups that become submenus 
